@@ -12,3 +12,5 @@ Average Revenue Per User.
 수익 모델의 효율성을 판단할 때 사용.
 
 </aside>
+
+[ARPPU%2042ef37315c4480a4a6d9c944acd833c9](ARPPU%2042ef37315c4480a4a6d9c944acd833c9)
